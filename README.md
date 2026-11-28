@@ -33,17 +33,17 @@ How can I adapt Fred George's original idea of Rapids, Rivers, and Ponds simply 
   They may create new events and publish them on the rapid, or they might 
   update a database, which could be considered a Pond, or they might do something else.
 
-As I understand it, Fred George envisioed the rivers to use a seperate channel from the rapid(s).
+As I understand it, Fred George envisioned the rivers using a separate channel from the rapid(s).
 
 ## Orchestration vs Choreography
 
-Rapids and Rivers are an example of micro service [Orchestration](https://camunda.com/blog/2023/02/orchestration-vs-choreography/#what-is-choreography-arlk) .
+Rapids and Rivers are an example of microservice [Orchestration](https://camunda.com/blog/2023/02/orchestration-vs-choreography/#what-is-choreography-arlk).
 
 
 
 ## The adaptation
 
-![img.png](img.png) T
+![img.png](img.png)
 
 
 _**River**s are both a [Selective Consumer](https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageSelector.html) and [Publisher](https://www.enterpriseintegrationpatterns.com/patterns/messaging/PublishSubscribeChannel.html) of [Event Message](https://www.enterpriseintegrationpatterns.com/patterns/messaging/EventMessage.html)s 
@@ -70,18 +70,18 @@ but I also test with
 which are supported by Spring Cloud Stream and can be configured in the application.yaml, i.e.,
 without changing the code.
 
-The Rapids are just a common destination name in the Spring Cloud stream configuration.
+The Rapids are just a common destination name in the Spring Cloud Stream configuration.
 
 ```properties
 spring.cloud.function.definition=anEventRiver
-dpring.cloud.stream.bindings.anEventRiver-in-0.destination=${KAFKA_RAPID_TOPIC:rapids}
+spring.cloud.stream.bindings.anEventRiver-in-0.destination=${KAFKA_RAPID_TOPIC:rapids}
 spring.cloud.stream.bindings.anEventRiver-out-0.destination=${KAFKA_RAPID_TOPIC:rapids}
 spring.cloud.stream.bindings.anEventRiver-in-0.group=anEventRiver-group
 spring.cloud.stream.kafka.binder.brokers=${KAFKA_BROKERS:localhost:9092}
 ```
 ### The River(s)
 
-Unlike Fred George's original idea, the River(s) are not a separate channel from the Rapids.12
+Unlike Fred George's original idea, the River(s) are not a separate channel from the Rapids.
 
 A `River` is created by calling the default method of the `River` interface, `aRiver()`,
 with a Predicate<CloudEvent> and a Function<CloudEvent, CloudEvent> as arguments.
