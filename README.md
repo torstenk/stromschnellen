@@ -1,14 +1,25 @@
 # Rapids, Rivers, Sources and Ponds
 
 [![Java](https://img.shields.io/badge/Java-25-brightgreen)](https://adoptium.net/temurin/releases/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.2-brightgreen)](https://spring.io/projects/spring-boot)
-[![CloudEvents](https://img.shields.io/badge/CloudEvents-1.0.2-brightgreen)](https://cloudevents.io/)
-[![Spring Cloud Stream](https://img.shields.io/badge/Spring%20Cloud%20Stream-4.2.0-brightgreen)](https://spring.io/projects/spring-cloud-stream)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.0-brightgreen)](https://spring.io/projects/spring-boot)
+[![CloudEvents SDK](https://img.shields.io/badge/CloudEvents%20SDK-5.1.0-brightgreen)](https://github.com/cloudevents/sdk-java)
+[![Spring Cloud Stream](https://img.shields.io/badge/Spring%20Cloud%20Stream-5.1.0-brightgreen)](https://spring.io/projects/spring-cloud-stream)
 [![Kafka](https://img.shields.io/badge/Kafka-Enabled-blue)](https://kafka.apache.org/)
 [![RabbitMQ](https://img.shields.io/badge/RabbitMQ-Enabled-blue)](https://www.rabbitmq.com/)
 [![Pulsar](https://img.shields.io/badge/Pulsar-Enabled-blue)](https://pulsar.apache.org/)
 
-Java 25 is required to build and use this library.
+Version 1.1.0 requires Java 25 and Spring Boot 4.2.0 to build and use this library.
+
+Spring Cloud 2026.0.0 manages Spring Cloud Stream 5.1.0. CloudEvents SDK 5.1.0
+uses the `cloudevents-json-jackson3` module for JSON serialization.
+Kafka compression dependencies use LZ4 1.11.4 and Snappy 1.1.10.9 for security fixes.
+
+## Publishing
+
+GitHub Packages publishing runs only for pushed release tags, such as `v1.1.0`,
+not for pushes to `main`. The tag must match the Maven version and reference
+a commit on `main`. Increment the Maven version for each release; published
+release versions cannot be overwritten.
 
 ## Overview
 How can I adapt Fred George's original idea of Rapids, Rivers, and Ponds simply and easily?
