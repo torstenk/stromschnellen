@@ -43,7 +43,7 @@
         </repository>
     </distributionManagement>
     <properties>
-        <java.version>21</java.version>
+        <java.version>25</java.version>
         <spring-cloud-stream.version>4.3.0</spring-cloud-stream.version>
         <cloudevents-spring.version>4.0.1</cloudevents-spring.version>
         <uuid-creator.version>6.1.1</uuid-creator.version>
@@ -106,8 +106,7 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>${maven-compiler-plugin.version}</version>
                 <configuration>
-                    <source>21</source>
-                    <target>21</target>
+                    <release>${java.version}</release>
                     <compilerArgs>
                         <arg>-proc:full</arg>
                     </compilerArgs>
@@ -132,7 +131,7 @@
                     </execution>
                 </executions>
                 <configuration>
-                    <source>21</source>
+                    <source>${java.version}</source>
                 </configuration>
             </plugin>
         </plugins>
