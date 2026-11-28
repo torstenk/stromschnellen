@@ -24,7 +24,7 @@ import java.util.function.Predicate;
  * }
  *}
  *<p>
- * Configuration of this River in a Spring Boot 3 application:
+ * Configuration of this River in a Spring Boot 4.2.0 application:
  *<p>
  *{@snippet lang="properties":
  * spring.function.definition=anEventRiver
