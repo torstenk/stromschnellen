@@ -47,7 +47,7 @@
         <spring-cloud.version>2026.0.0</spring-cloud.version>
         <cloudevents-spring.version>5.1.0</cloudevents-spring.version>
         <uuid-creator.version>6.1.1</uuid-creator.version>
-        <lz4-java.version>1.11.4</lz4-java.version>
+        <lz4-java.version>1.14.1</lz4-java.version>
         <snappy-java.version>1.1.10.9</snappy-java.version>
         <lombok.version>1.18.48</lombok.version>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
