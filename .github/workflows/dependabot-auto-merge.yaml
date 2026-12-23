@@ -1,8 +1,7 @@
 name: Dependabot auto-merge
 
 on:
-  # Metadata only; never checks out or executes pull request code.
-  pull_request_target: # zizmor: ignore[dangerous-triggers]
+  pull_request:
     branches:
       - main
 
